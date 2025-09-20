@@ -1,0 +1,47 @@
+.wrapper {
+    background: rgb(172, 167, 167);   
+  margin:0 auto;
+    padding: 20px;
+    max-width: 960px;
+}
+.wrapper:after{
+
+    display: block;
+    clear: both;
+}
+/* img {
+    float:left;
+    margin: 10px;
+} */
+/* 
+.blue{
+    background: blue;
+    float: right;
+}
+.red{
+    background: red;
+    float: right;
+} 
+.green{
+    background: green;
+}
+.box{
+    height: 100px;
+    width: 100px;
+} */
+ .service h2, .service p {
+  color:black;
+  margin: 10px 0;
+  text-align: center;
+ }
+
+ .service {
+    float: left;
+    width: 29%;
+    margin: 1%;
+    padding :1%;
+    height: 140px;
+   
+ }
+
+  
